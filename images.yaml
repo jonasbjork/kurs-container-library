@@ -52,7 +52,7 @@ images:
   license: Python-2.0; bundled component licenses
   source:
     reference: registry.access.redhat.com/ubi9/python-312:latest
-    digest: sha256:8cd368d763bf3903917f34f1642023e2b1d5e56e4311343453f75c5d0f50445f
+    digest: sha256:877f3de0518fe0001c063fc9d04605af625eede96fdb20bb138d1fcb68f5c8ac
     version: '3.12'
     documentation: https://github.com/sclorg/s2i-python-container
   command:
@@ -93,7 +93,7 @@ images:
   license: BSD-3-Clause (Flask); bundled component licenses
   source:
     reference: registry.access.redhat.com/ubi9/python-312:latest
-    digest: sha256:8cd368d763bf3903917f34f1642023e2b1d5e56e4311343453f75c5d0f50445f
+    digest: sha256:877f3de0518fe0001c063fc9d04605af625eede96fdb20bb138d1fcb68f5c8ac
     version: '3.12'
     documentation: https://github.com/sclorg/s2i-python-container
   command:
@@ -164,7 +164,7 @@ images:
   license: GPL-2.0-or-later (WordPress); bundled component licenses
   source:
     reference: registry.access.redhat.com/ubi9/php-83:latest
-    digest: sha256:34adf0b75b1f4c1118c452f7415ac350929659649c370c4a47892e129ceb8987
+    digest: sha256:8cd52e6294b05a373e3599e101701bd5d1a83783a1abfcbd5e9f7c95b60d15fd
     version: '8.3'
     documentation: https://github.com/sclorg/s2i-php-container
   command:
@@ -193,7 +193,7 @@ images:
   license: GPL-2.0-or-later (phpMyAdmin); bundled component licenses
   source:
     reference: registry.access.redhat.com/ubi9/php-83:latest
-    digest: sha256:34adf0b75b1f4c1118c452f7415ac350929659649c370c4a47892e129ceb8987
+    digest: sha256:8cd52e6294b05a373e3599e101701bd5d1a83783a1abfcbd5e9f7c95b60d15fd
     version: '8.3'
     documentation: https://github.com/sclorg/s2i-php-container
   command:

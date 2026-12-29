@@ -61,6 +61,10 @@ podman run --rm -p 127.0.0.1:8080:8080 localhost/kurs/python:test python3 -m htt
 ```
 
 Python-smoke startar HTTP-servern explicit för att testa runtimen under båda UID:n.
+CI kör `python3 scripts/library.py assess --name python` före import av Python-mirrorn,
+så att kompatibilitetsbedömningen gäller aktuell låst digest. Vid lokal uppdatering
+av Python-basen behöver samma kommando köras före `build`; den incheckade
+bedömningen är historiskt testunderlag och gäller bara digesten i den filen.
 phpMyAdmin 5.2.3:s medföljande Twig 3.11.3 blockerades av sex kritiska fynd. Ett
 versionslåst produktions-Composer-lås uppdaterar Twig till 3.30.0 och används i
 bygget; plugins och Composer-scripts körs inte. Detta är en dokumenterad anpassning

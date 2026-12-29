@@ -53,6 +53,9 @@ jobs:
       - name: Read-only upstream update report
         if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
         run: python3 scripts/library.py updates
+      - name: Assess locked Python mirror compatibility
+        if: ${{ inputs.image == '' || inputs.image == 'all' || inputs.image == 'python' }}
+        run: python3 scripts/library.py assess --name python
       - name: Build or import locked images
         env:
           IMAGE: ${{ inputs.image || 'all' }}
